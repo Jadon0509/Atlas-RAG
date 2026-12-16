@@ -1,0 +1,9 @@
+[
+ {"id":"HR-01","scope":"staff","title":"Annual leave","text":"Employees receive 20 days of annual leave per year. Submit leave requests to your manager five business days in advance."},
+ {"id":"IT-02","scope":"staff","title":"Equipment returns","text":"Return laptops and chargers to the IT service desk on the last working day. The service desk issues a return receipt."},
+ {"id":"FIN-03","scope":"staff","title":"Travel reimbursement","text":"Submit travel receipts within 14 days of returning from a business trip. Finance reviews expense reports every Friday."},
+ {"id":"SEC-04","scope":"staff","title":"Lost devices","text":"Report a lost device immediately to the service desk. Include the asset tag and the time the loss was noticed."},
+ {"id":"HR-05","scope":"staff","title":"Remote work","text":"Remote work is available two days per week. Agree your schedule with the team lead before Monday."},
+ {"id":"OPS-06","scope":"manager","title":"Vendor approvals","text":"Vendor renewal approvals require two budget owners. Archive the signed decision in the procurement folder."},
+ {"id":"OPS-07","scope":"manager","title":"Hiring forecast","text":"Quarterly hiring forecasts are due on the first Monday of March. Send the forecast to workforce planning."}
+]
